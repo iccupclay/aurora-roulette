@@ -1,0 +1,34 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#10131f">
+  <title>Aurora Roulette</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
+</head>
+<body>
+  <main class="shell">
+    <header><div class="logo">✦</div><div><h1>AURORA ROULETTE</h1><p>Virtual roulette · Play for fun</p></div></header>
+    <section id="auth" class="panel">
+      <h2>Welcome</h2>
+      <p class="muted">Create an account or sign in. New accounts receive 100,000 virtual credits.</p>
+      <label>Username<input id="username" autocomplete="username" placeholder="Choose a username"></label>
+      <label>Password<input id="password" type="password" autocomplete="current-password" placeholder="At least 6 characters"></label>
+      <div class="actions"><button id="signup">Create account</button><button id="login" class="secondary">Sign in</button></div>
+      <p id="authMsg" class="message"></p>
+    </section>
+    <section id="game" class="panel hidden">
+      <div class="topline"><div><span class="muted">PLAYER</span><strong id="playerName">—</strong></div><div class="balance"><span class="muted">VIRTUAL BALANCE</span><strong id="balance">100,000</strong></div></div>
+      <div class="wheel-wrap"><div class="wheel"><div class="wheel-center">A</div></div></div>
+      <div class="betrow"><label>Bet amount<input id="bet" type="number" min="1" step="1" value="1000"></label><button id="spin">SPIN</button></div>
+      <p class="hint">Demo only. Credits have no cash value and cannot be deposited or withdrawn.</p>
+      <div id="result" class="result">Choose your bet and spin.</div>
+      <button id="logout" class="secondary logout">Sign out</button>
+    </section>
+    <footer>© Aurora Roulette · Virtual credits only</footer>
+  </main>
+  <script src="app.js"></script>
+</body>
+</html>
